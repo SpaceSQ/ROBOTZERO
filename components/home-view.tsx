@@ -2,6 +2,7 @@
 
 import { MarkS2RB } from "@/components/marks";
 import { SiteNav } from "@/components/nav";
+import { SpatialRoboticsSection } from "@/components/SpatialRoboticsSection";
 import { TopBar } from "@/components/top-bar";
 import { useLang } from "@/components/lang";
 import { COPY } from "@/lib/copy";
@@ -21,12 +22,18 @@ export function HomeView() {
   const text = COPY[lang];
 
   return (
-    <div className="wrap">
-      <TopBar />
+    <div>
+      <div className="rz-raas">
+        <div className="wrap">
+          <TopBar />
+        </div>
+        <SpatialRoboticsSection />
+      </div>
+      <div className="wrap">
       <header className="hero">
-        <h1>
+        <div>
           <img className="brand-lockup" src="/brand/robotzero.png" alt="ROBOTZERO 机器人零号" width={2400} height={762} />
-        </h1>
+        </div>
         <p className="promise">{text.promise}</p>
         <p className="kicker">{text.products}</p>
       </header>
@@ -73,6 +80,7 @@ export function HomeView() {
           <a href="/privacy">{text.privacy}</a>
         </span>
       </footer>
+      </div>
     </div>
   );
 }
