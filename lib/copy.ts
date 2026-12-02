@@ -32,7 +32,7 @@ export const COPY = {
     researchLead: "Robotzero 机器人零号期待与 AI 大模型、AI 安全机构共同合作，共同建设研究实验室和成立联合研究工作组。",
     fundingLead: "Robotzero 机器人零号寻求政府 AI 产业投资基金、家庭基金的投资，以及来自 AI、安全、未来科技领域的公益基金的资助。",
     foot: "Miles Xiang · Robotzero 机器人零号",
-    icp: "粤ICP备19108396号-1",
+    icp: "广州零号软件科技有限公司 粤ICP备19108396号-1",
   },
   en: {
     langLabel: "Language",
@@ -70,7 +70,7 @@ export const COPY = {
     fundingLead:
       "Robotzero is seeking investment from government AI industry funds and family offices, and grants from public-interest funds in AI, safety, and future technology.",
     foot: "Miles Xiang · Robotzero",
-    icp: "ICP filing 粤ICP备19108396号-1",
+    icp: "Guangzhou RobotZero Software Technology Co., Ltd. ICP filing 粤ICP备19108396号-1",
   },
 } as const;
 
