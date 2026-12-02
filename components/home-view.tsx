@@ -80,6 +80,11 @@ export function HomeView() {
           <a href="/privacy">{text.privacy}</a>
         </span>
       </footer>
+      <p className="icp">
+        <a href="http://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">
+          {text.icp}
+        </a>
+      </p>
       </div>
     </div>
   );
