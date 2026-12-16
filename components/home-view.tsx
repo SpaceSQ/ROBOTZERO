@@ -35,6 +35,14 @@ export function HomeView() {
           <img className="brand-lockup" src="/brand/robotzero.png" alt="ROBOTZERO 机器人零号" width={2400} height={762} />
         </div>
         <p className="promise">{text.promise}</p>
+        <p style={{ margin: "18px auto 0", maxWidth: "46rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "10px 16px", fontSize: "14.5px" }}>
+          <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "10px" }}>[NEW · 2026.12.16]</strong>
+          <a href="/S2-JEPA" style={{ textDecoration: "underline" }}>
+            {lang === "zh"
+              ? "《超越视觉孤岛：S2-JEPA——基于十四维空间张量与具境智能的联合嵌入世界预测模型》双语论文与 P-SADL 代码正式发布 →"
+              : "S2-JEPA: 14D Spatial Tensor & Em-situ Joint-Embedding World Model (Bilingual Paper & P-SADL Code) →"}
+          </a>
+        </p>
         <p className="kicker">{text.products}</p>
       </header>
       <section className="products" aria-label={text.products}>
