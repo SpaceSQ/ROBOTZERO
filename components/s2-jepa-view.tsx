@@ -14,82 +14,88 @@ export function S2JepaView() {
       <TopBar page="research" />
       <main className="page">
         <p className="kicker" style={{ marginTop: 0 }}>
-          TAOHUAYUAN WORLD MODEL × ROBOTZERO JOINT RESEARCH · 2026-12-16
+          TAOHUAYUAN WORLD MODEL × ROBOTZERO OPEN SOURCE GENESIS · 2026-12-17
         </p>
         <h1>
           {zh
-            ? "超越视觉孤岛：S2-JEPA 联合嵌入空间世界预测模型"
-            : "Beyond the Ego-Visual Island: S2-JEPA Spatial World Model"}
+            ? "S2-JEPA 物理 AI 基础模型（V1.0 奠基白皮书与开源底座）"
+            : "S2-JEPA Physical AI Foundation Model (V1.0 Whitepaper & Open-Source Core)"}
         </h1>
         <p className="lead" style={{ maxWidth: "56rem" }}>
           {zh
-            ? "基于 9.6 m³ 智慧空间标准单元（SSSU）、十四维全息空间张量、UWB + 77GHz 毫米波双模盲感知、22 位 S2-DID 连续世界线身份与 P-SADL 物理守恒防坍缩损失的非视觉具境世界模型体系。"
-            : "A joint-embedding spatial world model grounded in isomorphic 9.6 m³ SSSU finite-volume cells, 14D holistic spatial tensors, UWB + 77GHz FMCW blind sensing, 22-character S2-DID worldlines, and P-SADL thermodynamic conservation regularization."}
+            ? "非百亿参数传统“大模型”：立足物理守恒律与全尺度自相似空间基元 X-SSS（2nm 分子晶胞 → 2m 人居标准单元 → 行星网格），以 S2-HAL 泛化多模态盲导核、十四要素耦合算子与 TDOG 空间生物实现单核 CPU 离线 0.7547 ms 九宫格反演及 +5s 递进空间预测，并经 S2RB v3.0 彩虹桥连接万千平行宇宙。"
+            : "Not a bloated cloud LLM: grounded in conservation laws and scale-invariant X-SSS spatial cells (2nm nano-cells → 2m human rooms → planetary grids), combining generalized S2-HAL multimodal blind perception, 14D coupled fluxes, and TDOG Spatial Organisms for 0.7547 ms offline CPU neighbor inversion and +5s horizon rollouts federated via the S2RB v3.0 Rainbow Bridge."}
         </p>
 
-        <section className="downloads" aria-label={zh ? "论文与开源代码下载" : "Paper & Code Downloads"}>
+        <section className="downloads" aria-label={zh ? "V1.0 物理AI基础模型白皮书与开源代码下载" : "V1.0 Whitepaper & Code Downloads"}>
           <div className="download">
-            <strong>{zh ? "中文学术论文 PDF" : "Chinese Academic Paper (PDF)"}</strong>
-            <span className="ver">S2-JEPA_Paper_v1.0_CN.pdf · A4 Vector Edition</span>
+            <strong>{zh ? "V1.0 物理AI白皮书 (中文 PDF)" : "V1.0 Whitepaper (Chinese PDF)"}</strong>
+            <span className="ver">S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf</span>
             <p>
               {zh
-                ? "完整五页学术排版，涵盖第一性原理诊断、14维张量形式化、P-SADL守恒损失、三级具境解耦与三大可证伪猜想。"
-                : "Full Chinese academic monograph with vector equations, architecture diagrams, and three falsifiable conjectures."}
+                ? "正式确立物理 AI 模型（S2-PAM）范式、2nm→2m 全尺度 X-SSS 晶格、S2-HAL 泛化盲导标准、5秒 TDOG 空间生物推演与 S2RB 平行宇宙架构。"
+                : "Foundational V1.0 Chinese whitepaper covering X-SSS(k), S2-HAL, +5s TDOG Spatial Organisms, and S2RB multiverse federation."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf" download>
+                DOWNLOAD V1.0 CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.tex" download>
+                LATEX (.TEX)
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
+            <strong>{zh ? "V1.0 英文奠基白皮书 PDF" : "V1.0 Genesis Whitepaper (EN PDF)"}</strong>
+            <span className="ver">S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf</span>
+            <p>
+              {zh
+                ? "面向全球物理 AI、具身机器人与世界模型社区发布的英文奠基白皮书与手机双语合订版。"
+                : "Global English V1.0 specification and 9:16 mobile bilingual reader edition."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/S2-JEPA_Physical_AI_Whitepaper_v1.0_EN.pdf" download>
+                DOWNLOAD V1.0 EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/S2-JEPA_Physical_AI_Mobile_v1.0_CN_EN.pdf" download>
+                MOBILE PDF
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
+            <strong>{zh ? "V1.0 物理AI开源底座代码" : "S2-PAM-Core v1.0 Open Prototype"}</strong>
+            <span className="ver">s2_jepa_physical_ai_v1.py · 0.7547 ms CPU</span>
+            <p>
+              {zh
+                ? "零外部云依赖直接可跑：涵盖 X-SSS(k=-9..+6)、S2-HAL 暗光衰减与玻璃幻觉破除、九宫格隔墙反演、+5s/+10s/+15s TDOG 空间生物推演及 S2RB 桥接。"
+                : "Zero-cloud runnable Python foundation: X-SSS scale invariance, S2-HAL glass de-hallucination, occluded neighbor inversion, +5s TDOG rollouts, and S2RB bridge."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/s2_jepa_physical_ai_v1.py" download>
+                DOWNLOAD V1.0 (.PY)
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
+            <strong>{zh ? "先导理论论文与 P-SADL 代码" : "Position Paper & P-SADL Code"}</strong>
+            <span className="ver">S2-JEPA_Paper_v1.0 · s2_jepa_psadl.py</span>
+            <p>
+              {zh
+                ? "12月16日首发理论论文《超越视觉孤岛》及 P-SADL 物理守恒防坍缩损失与 K=5 全同物体消歧验证代码。"
+                : "Dec 16 theoretical monograph Beyond the Ego-Visual Island and PyTorch P-SADL / S2-DID verification suite."}
             </p>
             <div className="files">
               <a href="/papers/S2-JEPA/S2-JEPA_Paper_v1.0_CN.pdf" download>
-                DOWNLOAD PDF
+                PAPER CN
               </a>
-              <a href="/papers/S2-JEPA/S2-JEPA_Paper_v1.0_CN.tex" download>
-                LATEX (.TEX)
-              </a>
-            </div>
-          </div>
-
-          <div className="download">
-            <strong>{zh ? "英文预印本论文 PDF" : "English Research Preprint (PDF)"}</strong>
-            <span className="ver">S2-JEPA_Paper_v1.0_EN.pdf · arXiv Style</span>
-            <p>
-              {zh
-                ? "面向国际机器学习与机器人学界发布的英文版技术论文，含跨学科五大赛道研究指南。"
-                : "Full English research paper formalizing Ego-Visual degeneracies, P-SADL, S2-RSI, and five cross-domain tracks."}
-            </p>
-            <div className="files">
               <a href="/papers/S2-JEPA/S2-JEPA_Paper_v1.0_EN.pdf" download>
-                DOWNLOAD PDF
+                PAPER EN
               </a>
-              <a href="/papers/S2-JEPA/S2-JEPA_Paper_v1.0_EN.tex" download>
-                LATEX (.TEX)
-              </a>
-            </div>
-          </div>
-
-          <div className="download">
-            <strong>{zh ? "手机竖屏双语阅读版 PDF" : "Mobile 9:16 Bilingual Reader"}</strong>
-            <span className="ver">S2-JEPA_Mobile_v1.0_CN_EN.pdf · 10 Pages</span>
-            <p>
-              {zh
-                ? "专为手机屏幕与社群分享定制的窄边距大字号中英双语合订本，无需双指缩放即可清晰阅读全部公式。"
-                : "Narrow-margin large-type bilingual edition engineered for mobile screens and instant messaging."}
-            </p>
-            <div className="files">
-              <a href="/papers/S2-JEPA/S2-JEPA_Mobile_v1.0_CN_EN.pdf" download>
-                DOWNLOAD MOBILE PDF
-              </a>
-            </div>
-          </div>
-
-          <div className="download">
-            <strong>{zh ? "P-SADL 与 S2-DID 参考实现" : "P-SADL & S2-DID Reference Code"}</strong>
-            <span className="ver">s2_jepa_psadl.py · PyTorch &amp; Stdlib</span>
-            <p>
-              {zh
-                ? "含 14D SSSU 编码器、14×14 热力学耦合矩阵、P-SADL 损失及 K=5 全同物体遮挡消歧实测（准确率 20% → 100%）。"
-                : "Runnable implementation of 14D SSSU encoding, P-SADL loss, Em-situ INTACT head, and K=5 identical-cup verification."}
-            </p>
-            <div className="files">
               <a href="/papers/S2-JEPA/s2_jepa_psadl.py" download>
-                DOWNLOAD PYTHON (.PY)
+                P-SADL (.PY)
               </a>
             </div>
           </div>
@@ -97,56 +103,62 @@ export function S2JepaView() {
 
         <section style={{ marginTop: "36px", borderTop: "1px solid var(--line)", paddingTop: "28px" }}>
           <h2 style={{ fontFamily: "var(--serif)", fontSize: "28px", margin: "0 0 14px" }}>
-            {zh ? "一、 第一性原理诊断：为何纯视觉“解决”不了真实物理世界的 JEPA？" : "1. First-Principles Diagnosis: Why Camera-Only JEPA Hits a Wall"}
+            {zh
+              ? "一、 范式分野与全尺度 X-SSS(k) 晶格：为什么是“物理 AI 模型”而非“大模型”？"
+              : "1. Physical AI Model vs. LLM & Scale-Invariant X-SSS(k) Lattice (2nm to Planetary)"}
           </h2>
           <p>
             {zh
-              ? "2026 年末，尽管供给侧防坍缩（SADL）与毫秒级免搜索映射（INTACT，2.9–5.5 ms）解决了单步桌面反射效率，第三方在 40 项复杂多步任务上的复现成功率仍仅为 16.7%，且面对多个外观相同物体时因表征简并跌至 0%。根源在于二维光学投影对温度梯度、O2/CO2 分压、VOC 气味、摩擦阻尼及能耗完全失明，且在卧室、卫浴与康养院等隐私禁区无法部署摄像头。"
-              : "Despite late-2026 progress in supply-side variance regularization (SADL) and search-free System-0 reflexes (INTACT, 2.9–5.5 ms), multi-step reproductions remain near 16.7% across 40 tasks and drop to 0% on multi-identical-object tasks. 2D RGB projection is blind to thermal gradients, gas partial pressures, VOCs, friction, and power draw—and is strictly prohibited in private bedrooms and eldercare wards."}
+              ? "大语言模型（LLM）之所以需要百亿至万亿参数，是因为自然语言词汇是任意演化的文化约定，必须靠海量参数死记共现概率；而三维物理世界遵循尺度不变的热力学、动量守恒与边界通量法则。S2-PAM 定义比例恒为 1:1:1.2 的全尺度空间基元 X-SSS(k)：k=0 对标人类居住办公 2m × 2m × 2.4m（9.6 m³）标准单元（SSS），向下可任意缩至 2nm × 2nm × 2.4nm（k=-9）描述细胞离子通道与 2nm 芯片栅极热电耦合，向上对接 S2 行星网格解算引擎。"
+              : "LLMs require hundreds of billions of parameters because linguistic tokens are arbitrary conventions; physical 3D space obeys scale-invariant conservation laws. S2-PAM defines the 1:1:1.2 self-similar X-SSS(k) lattice spanning 2nm × 2nm × 2.4nm molecular/semiconductor cells (k=-9), 2.0m × 2.0m × 2.4m human living/working spaces (k=0), and S2 planetary grids."}
           </p>
           <img
-            src="/papers/S2-JEPA/card1_diagnosis_inflection.png"
-            alt="S2-JEPA Diagnosis"
+            src="/papers/S2-JEPA/v1_card1_pam_vs_llm.png"
+            alt="S2-PAM vs LLM"
+            style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "16px 0" }}
+          />
+          <img
+            src="/papers/S2-JEPA/v1_card2_xsss_scale_invariance.png"
+            alt="X-SSS Scale Invariance"
             style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "16px 0" }}
           />
         </section>
 
         <section style={{ marginTop: "32px", borderTop: "1px solid var(--line)", paddingTop: "28px" }}>
           <h2 style={{ fontFamily: "var(--serif)", fontSize: "28px", margin: "0 0 14px" }}>
-            {zh ? "二、 十四维空间张量、P-SADL 守恒损失与三级具境空间大脑" : "2. 14D Spatial Tensors, P-SADL Conservation, and Em-situ Decoupling"}
+            {zh
+              ? "二、 S2-HAL 泛化多模态盲导标准、九宫格隔墙反演与 5秒级 TDOG 空间生物推演"
+              : "2. Generalized S2-HAL Perception, Occluded 9-Grid Inversion & +5s TDOG Spatial Organisms"}
           </h2>
           <p>
             {zh
-              ? "S2-JEPA 将建筑空间离散化为 2.0m × 2.0m × 2.4m（9.6 m³）同构 SSSU 网格，以 7×7 mm UWB + 77GHz 毫米波雷达盲感知底座与 22 位无连字符 S2-DID 锁定连续时空世界线（在 K=5 全同白杯遮挡实测中将区分准确率从 20% 拉升至 100%）。算力沿空间解耦为 System 2（2.4m 机器人基地：LLM + 硅基三定律 L0 物理死锁）、System 1（SpaceSQ 图预测器与共享空间总线）与 System 0（ROBOTZERO 康养终端、雪纳瑞创客家具底座与零 SLAM 外来人形机器人 2–5 ms 反射），并与 TDOG 欺骗性物理学（触觉视界剔除）构成严格感知-生成对偶。"
-              : "S2-JEPA discretizes space into 2.0m × 2.0m × 2.4m (9.6 m³) SSSUs, locking entity worldlines via 7×7 mm UWB + 77GHz FMCW radar and 22-character S2-DID tokens (boosting K=5 identical-object disambiguation from 20% to 100%). Compute decouples across System 2 (2.4m Robot Base with L0 Silicon Three Laws deadlock), System 1 (SpaceSQ Graph-JEPA + Shared Spatial Bus), and System 0 (2–5 ms Em-situ INTACT reflexes on ROBOTZERO eldercare units, Schnauzer maker bases, and zero-SLAM guest humanoids)."}
+              ? "为确保硬件最大普适性，前期提及的“7×7mm UWB + 77GHz 雷达”仅作为零号实验室微型化测试实例；S2-HAL 正式泛化为任意频段/封装 UWB + 毫米波双模盲导核 + 可插拔视觉、触觉、MEMS 与直觉感质（Qualia-First，支持 metrics=null）扩展槽。单核 CPU 离线仅需 0.7547 ms 即可识破高透玻璃墙幻觉、隔墙反演相邻 X-SSS 隐藏态，并以 +5s/+10s/+15s 步长协同演化 TDOG 空间生物（琥珀棱镜护界灵、桃源暖炉萤火伴侣）。"
+              : "Clarifying the 7×7mm 77GHz SiP as one lab test instance, S2-HAL standardizes any UWB + mmWave dual-blind core with hot-pluggable Vision, Tactile, MEMS, and Qualia-First natural-language slots (metrics=null supported). On a single offline CPU thread (0.7547 ms), S2-PAM resolves transparent glass hallucinations, inverts occluded 9-grid neighbor activity, and rolls out +5s/+10s/+15s horizons coupled with TDOG Spatial Organisms."}
           </p>
           <img
-            src="/papers/S2-JEPA/card2_emsitu_3tier_arch.png"
-            alt="S2-JEPA Em-situ 3-Tier Architecture"
-            style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "16px 0" }}
-          />
-          <img
-            src="/papers/S2-JEPA/card3_psadl_tdog_duality.png"
-            alt="S2-JEPA P-SADL Equations"
+            src="/papers/S2-JEPA/v1_card3_hal_5s_tdog_rollout.png"
+            alt="S2-HAL and 5s TDOG Rollout"
             style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "16px 0" }}
           />
         </section>
 
         <section style={{ marginTop: "32px", borderTop: "1px solid var(--line)", paddingTop: "28px" }}>
           <h2 style={{ fontFamily: "var(--serif)", fontSize: "28px", margin: "0 0 14px" }}>
-            {zh ? "三、 三大可证伪理论猜想、S2-RSI 自进化与五大跨界新赛道" : "3. Three Falsifiable Conjectures, S2-RSI & Five Research Tracks"}
+            {zh
+              ? "三、 离线微宇宙自治与 S2RB v3.0 彩虹桥平行宇宙连接"
+              : "3. Offline Sovereign Micro-Universes & S2RB v3.0 Parallel-Universe Federation"}
           </h2>
           <img
-            src="/papers/S2-JEPA/card4_paradigm_conjectures.png"
-            alt="S2-JEPA Conjectures and LLM Comparison"
+            src="/papers/S2-JEPA/v1_card4_s2rb_multiverse.png"
+            alt="S2RB Parallel Universes"
             style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "16px 0" }}
           />
           <p>
             {zh
-              ? "围绕供给物理完备性猜想、潜测度-自由能同构猜想及同构 SSSU 物理微扰锚定 S2-RSI 收敛猜想，Robotzero 机器人零号诚邀全球大模型实验室、机器人团队与安全机构通过研究合作通道共建 Taohuayuan-Bench 基准测试集与联合工作组。"
-              : "Centered on Physical Completeness of Supply, Latent Metric–Free Energy Isomorphism, and SSSU-Grounded S2-RSI Convergence, Robotzero invites AI model labs, robotics teams, and safety institutes to co-develop Taohuayuan-Bench via our Joint Research channel."}
+              ? "每一个未连接的 X-SSS 都是 100% 离线自洽的独立平行宇宙；当跨尺度沙盒、智能住宅或跨引擎虚拟世界（UE5/Unity/Minecraft）需要协同时，经 S2RB v3.0 彩虹桥完成单体迁徙或分身 CRDT + Merkle 编年史因果合流。Robotzero 诚邀全球研究机构、硬件厂商与投资伙伴启动联合实验室与产业合作。"
+              : "Every isolated X-SSS runs 100% offline as a sovereign parallel universe, connecting across scales and virtual game worlds via S2RB v3.0 CRDT + Merkle Chronicles. Robotzero invites research labs, hardware partners, and strategic investors to collaborate."}
           </p>
-          <p style={{ marginTop: "20px" }}>
+          <p style={{ marginTop: "20px", display: "flex", gap: "14px", flexWrap: "wrap" }}>
             <Link
               href="/research"
               style={{
@@ -160,6 +172,20 @@ export function S2JepaView() {
               }}
             >
               {zh ? "申请 S2-JEPA 联合研究工作组 →" : "JOIN S2-JEPA WORKING GROUP →"}
+            </Link>
+            <Link
+              href="/funding"
+              style={{
+                display: "inline-block",
+                padding: "12px 24px",
+                border: "1px solid var(--ink)",
+                color: "var(--ink)",
+                textDecoration: "none",
+                letterSpacing: "0.12em",
+                fontWeight: 600,
+              }}
+            >
+              {zh ? "战略融资与产业合作接洽 →" : "FUNDING & STRATEGIC PARTNERSHIP →"}
             </Link>
           </p>
         </section>
