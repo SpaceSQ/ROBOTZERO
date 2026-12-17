@@ -12,7 +12,7 @@ test("the keyword pass is one shared arrangement", () => {
   const parts = KEYWORD_PASS.split("|");
   assert.equal(new Set(parts).size, parts.length);
   assert.equal(parts[0], "Robotzero");
-  assert.equal(parts.at(-1), "robotzero.com");
+  assert.equal(parts.at(-1), "robot0.com");
   assert.equal(geoDocument().keywordPass, KEYWORD_PASS);
   assert.match(llmsTxt(), new RegExp(KEYWORD_PASS.replace(/[|]/g, "\\|")));
   for (const product of PRODUCTS) assert.match(llmsTxt(), new RegExp(product.href.replace(/[.]/g, "\\.")));

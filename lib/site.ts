@@ -1,12 +1,12 @@
-/** Canonical copy for robotzero.com. Pages, JSON-LD, and llms.txt all read this file. */
+/** Canonical copy for robot0.com. Pages, JSON-LD, and llms.txt all read this file. */
 
-export const SITE = "https://robotzero.com";
+export const SITE = "https://www.robot0.com";
 export const INBOX = "xiangmiles@gmail.com";
 export const REPO = "https://github.com/SpaceSQ/ROBOTZERO";
 
 /** Official keyword arrangement. Same order in HTML, JSON-LD, /geo, and /llms.txt. Not a login secret. */
 export const KEYWORD_PASS =
-  "Robotzero|机器人零号|碳硅共生世界|S2-AIOS|S2碳硅共生操作系统|S2RB|S2彩虹桥|ZERO.TRUST_PROXY|Red-Anchor|红锚哨兵|Red-Anchor-Observer|红锚观察者|Miles-Xiang|robotzero.com";
+  "Robotzero|机器人零号|碳硅共生世界|S2-AIOS|S2碳硅共生操作系统|S2RB|S2彩虹桥|ZERO.TRUST_PROXY|Red-Anchor|红锚哨兵|Red-Anchor-Observer|红锚观察者|Miles-Xiang|robot0.com";
 
 export const TITLE = "Robotzero 机器人零号，与你共创碳硅共生世界";
 export const PROMISE = "与你共创碳硅共生世界";
