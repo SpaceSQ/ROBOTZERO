@@ -35,14 +35,29 @@ export function HomeView() {
           <img className="brand-lockup" src="/brand/robotzero.png" alt="ROBOTZERO 机器人零号" width={2400} height={762} />
         </div>
         <p className="promise">{text.promise}</p>
-        <p style={{ margin: "18px auto 0", maxWidth: "48rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "10px 16px", fontSize: "14.5px" }}>
-          <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "10px" }}>[OPEN SOURCE · 2026.12.17]</strong>
-          <a href="/S2-JEPA" style={{ textDecoration: "underline" }}>
-            {lang === "zh"
-              ? "正式开源！《S2-JEPA 物理 AI 基础模型白皮书（V1.0 奠基版）》与 S2-PAM-Core v1.0 底座（2nm→2m 全尺度 X-SSS · 0.75ms 离线 5秒 TDOG 推演 · 彩虹桥平行宇宙）→"
-              : "Open-Sourced: S2-JEPA Physical AI Foundation Model Whitepaper V1.0 & S2-PAM-Core v1.0 (2nm–2m X-SSS · 0.75ms Offline +5s TDOG Rollout · S2RB Multiverse) →"}
-          </a>
-        </p>
+        <div style={{ margin: "18px auto 0", maxWidth: "52rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "12px 18px", fontSize: "14.2px", textAlign: "left", lineHeight: 1.65 }}>
+          <div style={{ marginBottom: "6px" }}>
+            <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[WHITEPAPER · 2026.12.19]</strong>
+            <a href="/S2-JEPA" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
+              {lang === "zh"
+                ? "《具境智能（Em-situ AI 2.0）白皮书》（泛在空间联接底座 × S2-JEPA 双螺旋）→"
+                : "Em-situ AI 2.0 Whitepaper (Ubiquitous Spatial OS × S2-JEPA Double Helix) →"}
+            </a>
+            <a href="/papers/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[CN PDF]</a>
+            <a href="/papers/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf" download style={{ fontFamily: "var(--mono)", fontSize: "12.5px" }}>[EN PDF]</a>
+          </div>
+          <div>
+            <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[OPEN SANDBOX · 2026.12.19]</strong>
+            <a href="/sandboxes" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
+              {lang === "zh"
+                ? "S2-JEPA 三大标志性开源物理 AI 标准沙盒（4㎡实验室 · 20GP集装箱 · 36㎡火星基地）与项目登记 →"
+                : "S2-JEPA 3 Open Physical AI Sandboxes (4m² Lab · 20GP Box · 36m² Mars) & Project Registry →"}
+            </a>
+            <a href="/papers/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[CN PDF]</a>
+            <a href="/papers/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[EN PDF]</a>
+            <a href="/papers/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py" download style={{ fontFamily: "var(--mono)", fontSize: "12.5px" }}>[SDK .PY]</a>
+          </div>
+        </div>
         <p className="kicker">{text.products}</p>
       </header>
       <section className="products" aria-label={text.products}>

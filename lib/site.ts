@@ -27,7 +27,13 @@ export const FUNDING_LEAD =
 
 export const LEGAL_NAME = "广州零号软件科技有限公司";
 
-export const RESEARCH_TOPICS = ["AI大模型机构", "AI安全机构", "联合研究实验室", "联合研究工作组"] as const;
+export const RESEARCH_TOPICS = [
+  "AI大模型机构",
+  "AI安全机构",
+  "联合研究实验室",
+  "联合研究工作组",
+  "开源物理AI沙盒项目登记",
+] as const;
 export const FUNDING_TOPICS = ["政府AI产业投资基金", "家庭基金", "公益基金"] as const;
 
 export type Lane = "research" | "funding";

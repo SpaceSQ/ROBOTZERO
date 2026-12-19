@@ -79,6 +79,7 @@ export const TOPIC_EN: Record<string, string> = {
   AI安全机构: "AI safety institute",
   联合研究实验室: "Joint research laboratory",
   联合研究工作组: "Joint research group",
+  开源物理AI沙盒项目登记: "Open Physical AI Sandbox Registration",
   政府AI产业投资基金: "Government AI industry fund",
   家庭基金: "Family office",
   公益基金: "Public-interest fund",

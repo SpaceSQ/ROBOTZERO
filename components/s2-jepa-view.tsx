@@ -27,7 +27,49 @@ export function S2JepaView() {
             : "Not a bloated cloud LLM: grounded in conservation laws and scale-invariant X-SSS spatial cells (2nm nano-cells → 2m human rooms → planetary grids), combining generalized S2-HAL multimodal blind perception, 14D coupled fluxes, and TDOG Spatial Organisms for 0.7547 ms offline CPU neighbor inversion and +5s horizon rollouts federated via the S2RB v3.0 Rainbow Bridge."}
         </p>
 
-        <section className="downloads" aria-label={zh ? "V1.0 物理AI基础模型白皮书与开源代码下载" : "V1.0 Whitepaper & Code Downloads"}>
+        <section className="downloads" aria-label={zh ? "具境智能2.0、三大开源沙盒与V1.0白皮书下载" : "Em-situ AI 2.0, Open Sandboxes & V1.0 Downloads"}>
+          <div className="download">
+            <strong>{zh ? "具境智能 2.0 白皮书 (中/英 PDF)" : "Em-situ AI 2.0 Whitepaper (CN/EN PDF)"}</strong>
+            <span className="ver">Em-situ_AI_2.0_Whitepaper_CN / _EN.pdf</span>
+            <p>
+              {zh
+                ? "泛在空间联接微内核 OS、Matter/KNX 智能家居五枢织网、具身智能外脑卸载与环境代劳，以及同 S2-JEPA 两大预测情形的双螺旋协同架构。"
+                : "5-layer spatial connectivity OS, Matter/KNX smart-home fabric, 75–85% SLAM offload & Ambient Co-Actuation paired with S2-JEPA Regimes I & II."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/Em-situ_AI_2.0_Whitepaper_CN.pdf" download>
+                EM-SITU 2.0 CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/Em-situ_AI_2.0_Whitepaper_EN.pdf" download>
+                EM-SITU 2.0 EN PDF
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
+            <strong>{zh ? "三大开源物理AI沙盒 (中/英规范 & SDK)" : "3 Open Physical AI Sandboxes (CN/EN & SDK)"}</strong>
+            <span className="ver">S2-Lab-4m2 · S2-Container-20GP · S2-Mars-36m2</span>
+            <p>
+              {zh
+                ? "4㎡实验室、20英尺AI集装箱与36㎡火星基地（单核离线 0.2329ms），面向全球物理AI免费开源开放，支持在线项目信息登记。"
+                : "4m² Lab, 20ft ISO Container & 36m² Mars Base (0.2329ms CPU); free open-source access with mandatory Robotzero project registration."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_CN.pdf" download>
+                SPEC CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/sandboxes/S2-JEPA_Open_Sandbox_Spec_v1.0_EN.pdf" download>
+                SPEC EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/sandboxes/s2_jepa_sandbox_suite.py" download>
+                SDK (.PY)
+              </a>
+              <Link href="/sandboxes">
+                {zh ? "项目登记 →" : "REGISTER →"}
+              </Link>
+            </div>
+          </div>
+
           <div className="download">
             <strong>{zh ? "V1.0 物理AI白皮书 (中文 PDF)" : "V1.0 Whitepaper (Chinese PDF)"}</strong>
             <span className="ver">S2-JEPA_Physical_AI_Whitepaper_v1.0_CN.pdf</span>
@@ -160,12 +202,26 @@ export function S2JepaView() {
           </p>
           <p style={{ marginTop: "20px", display: "flex", gap: "14px", flexWrap: "wrap" }}>
             <Link
-              href="/research"
+              href="/sandboxes"
               style={{
                 display: "inline-block",
                 padding: "12px 24px",
                 background: "var(--red)",
                 color: "#fff",
+                textDecoration: "none",
+                letterSpacing: "0.12em",
+                fontWeight: 600,
+              }}
+            >
+              {zh ? "进入三大开源物理 AI 沙盒与项目登记中心 →" : "OPEN 3 PHYSICAL AI SANDBOXES & REGISTRY →"}
+            </Link>
+            <Link
+              href="/research"
+              style={{
+                display: "inline-block",
+                padding: "12px 24px",
+                border: "1px solid var(--ink)",
+                color: "var(--ink)",
                 textDecoration: "none",
                 letterSpacing: "0.12em",
                 fontWeight: 600,
