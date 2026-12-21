@@ -22,6 +22,49 @@ export function ResearchView() {
           style={{
             margin: "24px 0 20px",
             padding: "22px 24px",
+            border: "1.5px solid var(--red)",
+            background: "var(--paper-2)",
+          }}
+        >
+          <p style={{ margin: "0 0 6px", color: "var(--red)", fontFamily: "var(--mono)", fontSize: "12px", letterSpacing: "0.16em" }}>
+            SILT V1.1 TECHNICAL ARTICLE &amp; SPATIAL SOVEREIGNTY MANIFESTO (CN / EN) · 2026-12-20
+          </p>
+          <h2 style={{ margin: "0 0 10px", fontFamily: "var(--serif)", fontSize: "25px" }}>
+            {zh
+              ? "《智慧空间智能杠杆模型（SILT v1.1）》专业技术文章与《智慧空间主权与智能杠杆宣言》（联合白皮书增刊 v1.1）"
+              : "Spatial Intelligence Leverage Model (SILT v1.1) Technical Article & Spatial Sovereignty Manifesto (Joint Whitepaper Addendum v1.1)"}
+          </h2>
+          <p style={{ margin: "0 0 14px", fontSize: "15px", color: "var(--muted)" }}>
+            {zh
+              ? "向忠宏（Miles Xiang）撰：正面回应 OpenAI“百万行代码 1000 天审查与消极减速论”，提出“近端千倍弹性白盒级联 + 远端马尔可夫物理边界坍缩漏斗”双区段无界智能杠杆架构，使固定 3~4 层深度的本地主权工具链可无上限治理从千倍到百万倍以上的超级智能。配套公开基于 9.6 m³ 耦合热/气/声/电/运动学微分方程真实运行的 120 幕（7,200 步）软件在环实测代码与全部原始日志：单核 CPU 单幕平均核验 0.1983 ms，66.7:1 极值无损蒸馏，90 幕违规方案 100.0%（90/90）精准拦截。"
+              : "By Miles Xiang: counters OpenAI's Dec-14 deceleration thesis via the Dual-Zone Unbounded SILT v1.1 model (Zone I ≤1,000× elastic white-box cascade + Zone II Markov Physical Boundary Collapse funnel governing 10⁶×+ ASI within ≤4 fixed local tiers). Includes an executed and fully archived 120-episode (7,200-step) coupled ODE Software-in-the-Loop verification suite (0.1983 ms/episode CPU verify time, 66.7:1 lossless extrema distillation, 100.0% [90/90] hazard interception, SHA-256 raw logs)."}
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", fontFamily: "var(--mono)", fontSize: "13px" }}>
+            <a href="/papers/S2-JEPA/SILT_Technical_Article_CN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载专业技术文章 (中文 PDF)" : "TECHNICAL ARTICLE (CN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_Technical_Article_EN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载专业技术文章 (EN PDF)" : "TECHNICAL ARTICLE (EN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_CN.pdf" download>
+              {zh ? "空间主权宣言增刊 (中文 PDF)" : "MANIFESTO v1.1 (CN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_EN.pdf" download>
+              {zh ? "空间主权宣言增刊 (EN PDF)" : "MANIFESTO v1.1 (EN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/silt_physical_sil_experiment.py" download>
+              {zh ? "120幕物理实测代码 (.PY)" : "SIL EXPERIMENT (.PY)"}
+            </a>
+            <a href="/papers/S2-JEPA/experiment_logs/silt_sil_120_episodes_summary.csv" download>
+              {zh ? "原始逐幕记录 (.CSV)" : "RAW AUDIT LOG (.CSV)"}
+            </a>
+          </div>
+        </section>
+
+        <section
+          style={{
+            margin: "0 0 20px",
+            padding: "22px 24px",
             border: "1px solid var(--line)",
             background: "var(--paper-2)",
           }}

@@ -36,6 +36,19 @@ export function HomeView() {
         </div>
         <p className="promise">{text.promise}</p>
         <div style={{ margin: "18px auto 0", maxWidth: "52rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "12px 18px", fontSize: "14.2px", textAlign: "left", lineHeight: 1.65 }}>
+          <div style={{ marginBottom: "6px", paddingBottom: "6px", borderBottom: "1px dashed var(--line)" }}>
+            <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[TECHNICAL ARTICLE · 2026.12.20]</strong>
+            <a href="/research" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
+              {lang === "zh"
+                ? "《智慧空间智能杠杆模型（SILT v1.1）》专业技术文章、主权宣言增刊与 120 幕物理实测日志 →"
+                : "Spatial Intelligence Leverage Model (SILT v1.1) Technical Article, Manifesto & 120-Episode Logs →"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_Technical_Article_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[文章 CN]</a>
+            <a href="/papers/S2-JEPA/SILT_Technical_Article_EN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[ARTICLE EN]</a>
+            <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[宣言 CN]</a>
+            <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_EN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[MANIFESTO EN]</a>
+            <a href="/papers/S2-JEPA/silt_physical_sil_experiment.py" download style={{ fontFamily: "var(--mono)", fontSize: "12.5px" }}>[SIL .PY]</a>
+          </div>
           <div style={{ marginBottom: "6px" }}>
             <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[WHITEPAPER · 2026.12.19]</strong>
             <a href="/S2-JEPA" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>

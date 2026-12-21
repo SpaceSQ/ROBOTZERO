@@ -29,6 +29,36 @@ export function S2JepaView() {
 
         <section className="downloads" aria-label={zh ? "具境智能2.0、三大开源沙盒与V1.0白皮书下载" : "Em-situ AI 2.0, Open Sandboxes & V1.0 Downloads"}>
           <div className="download">
+            <strong>{zh ? "SILT v1.1 专业技术文章与宣言增刊 (附原始实验记录)" : "SILT v1.1 Technical Article & Manifesto (With Raw Logs)"}</strong>
+            <span className="ver">SILT_Technical_Article &amp; 120-Episode ODE Audit (2026.12.20)</span>
+            <p>
+              {zh
+                ? "双区段无界智能杠杆（千倍内白盒级联 + 百万倍以上马尔可夫物理边界坍缩），含 120 幕(7,200步)微分方程实测代码与原始 CSV/JSONL 归档。"
+                : "Dual-zone unbounded spatial lever (≤10³× white-box cascade + 10⁶×+ Markov boundary funnel) with 120-episode ODE experiment & raw logs."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/SILT_Technical_Article_CN.pdf" download>
+                TECH ARTICLE CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/SILT_Technical_Article_EN.pdf" download>
+                TECH ARTICLE EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_CN.pdf" download>
+                MANIFESTO CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/SILT_Manifesto_Whitepaper_Addendum_EN.pdf" download>
+                MANIFESTO EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/silt_physical_sil_experiment.py" download>
+                SIL EXPERIMENT (.PY)
+              </a>
+              <a href="/papers/S2-JEPA/experiment_logs/silt_sil_120_episodes_summary.csv" download>
+                RAW LOG (.CSV)
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
             <strong>{zh ? "具境智能 2.0 白皮书 (中/英 PDF)" : "Em-situ AI 2.0 Whitepaper (CN/EN PDF)"}</strong>
             <span className="ver">Em-situ_AI_2.0_Whitepaper_CN / _EN.pdf</span>
             <p>
