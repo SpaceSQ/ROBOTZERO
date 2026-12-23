@@ -29,6 +29,33 @@ export function S2JepaView() {
 
         <section className="downloads" aria-label={zh ? "具境智能2.0、三大开源沙盒与V1.0白皮书下载" : "Em-situ AI 2.0, Open Sandboxes & V1.0 Downloads"}>
           <div className="download">
+            <strong>{zh ? "SILT v2.0 行星安全路由器白皮书与全球倡议书 (RFC)" : "SILT v2.0 Planetary Router Whitepaper & Global RFC"}</strong>
+            <span className="ver">S2-PSR v1.0 · Frontier Lab SDK &amp; 22,680-Step Logs (2026.12.22)</span>
+            <p>
+              {zh
+                ? "地球生物圈开源低阶智能体防线与 9.6m³—地球级四阶分形护盾，含面向前沿大模型实验室的合规 SDK 与 81 单元实测 CSV。"
+                : "Biosphere-Exosphere partition & 9.6m³-to-Earth fractal shields, shipping Frontier AI Lab Compliance SDK & 22,680-step audit CSV."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_CN.pdf" download>
+                ROUTER WP CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_EN.pdf" download>
+                ROUTER WP EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/RFC-S2-PSR-2026_Earth_Physical_Safety_Routing_CN_EN.md" download>
+                RFC-S2-PSR-2026 (.MD)
+              </a>
+              <a href="/papers/S2-JEPA/s2_frontier_physical_router_sdk.py" download>
+                FRONTIER SDK (.PY)
+              </a>
+              <a href="/papers/S2-JEPA/router_experiment_logs/s2_psr_planetary_81cells_steps.csv" download>
+                22,680-STEP LOG (.CSV)
+              </a>
+            </div>
+          </div>
+
+          <div className="download">
             <strong>{zh ? "SILT v1.1 专业技术文章与宣言增刊 (附原始实验记录)" : "SILT v1.1 Technical Article & Manifesto (With Raw Logs)"}</strong>
             <span className="ver">SILT_Technical_Article &amp; 120-Episode ODE Audit (2026.12.20)</span>
             <p>

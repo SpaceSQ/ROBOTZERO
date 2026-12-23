@@ -27,6 +27,46 @@ export function ResearchView() {
           }}
         >
           <p style={{ margin: "0 0 6px", color: "var(--red)", fontFamily: "var(--mono)", fontSize: "12px", letterSpacing: "0.16em" }}>
+            SILT V2.0 PLANETARY SAFETY ROUTER WHITEPAPER &amp; GLOBAL FRONTIER LABS RFC · 2026-12-22
+          </p>
+          <h2 style={{ margin: "0 0 10px", fontFamily: "var(--serif)", fontSize: "25px" }}>
+            {zh
+              ? "《智慧空间智能杠杆（SILT v2.0）与物理 AI 行星安全路由器白皮书》暨《地球物理空间安全路由公开倡议书（RFC-S2-PSR-2026）》"
+              : "SILT v2.0 & The Physical AI Planetary Safety Router Whitepaper + Global Frontier AI Labs Open RFC (RFC-S2-PSR-2026)"}
+          </h2>
+          <p style={{ margin: "0 0 14px", fontSize: "15px", color: "var(--muted)" }}>
+            {zh
+              ? "向忠宏（Miles Xiang）主笔：确立“地外深空与特许隔离科研特区归超级智能全速演化、地球生物圈物理空间归人类与开源分布式低阶智能体（A0/A1）主宰”的空间宪政分界。配套面向全球前沿大模型研发与发布机构的零依赖合规参考套件 s2_frontier_physical_router_sdk.py 及 81 单元行星切片 22,680 步原始实测记录：平时态双向互信接纳率 100.0%，隐蔽亚阈值电网共振过载能量衰减 94.44%，行星级多扇区攻击下室内越界 100.0% 清零（2,718→0 次）、过载能量衰减 99.39%、81/81 空间维持恒温宜居。"
+              : "Authored by Miles Xiang: establishes Biosphere-Exosphere Habitat Partitioning (deep space & air-gapped enclaves for ASI; Earth's physical biosphere governed by humanity with open-source distributed A0/A1 guardians) and the S2-PSR Safety Router. Ships drop-in Frontier AI Lab Compliance SDK (s2_frontier_physical_router_sdk.py) and 22,680-step raw planetary-slice logs: 100.0% peacetime symbiosis throughput, 94.44% stealth resonance overload attenuation, and 100.0% (2,718→0) room-breach elimination preserving 81/81 habitable rooms."}
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", fontFamily: "var(--mono)", fontSize: "13px" }}>
+            <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_CN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载中文白皮书 (CN PDF)" : "ROUTER WHITEPAPER (CN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_EN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载英文白皮书 (EN PDF)" : "ROUTER WHITEPAPER (EN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/RFC-S2-PSR-2026_Earth_Physical_Safety_Routing_CN_EN.md" download>
+              {zh ? "全球公开倡议书 (RFC .MD)" : "GLOBAL FRONTIER RFC (.MD)"}
+            </a>
+            <a href="/papers/S2-JEPA/s2_frontier_physical_router_sdk.py" download>
+              {zh ? "前沿大模型合规 SDK (.PY)" : "FRONTIER LAB SDK (.PY)"}
+            </a>
+            <a href="/papers/S2-JEPA/router_experiment_logs/s2_psr_planetary_81cells_steps.csv" download>
+              {zh ? "22,680步原始记录 (.CSV)" : "22,680-STEP RAW LOG (.CSV)"}
+            </a>
+          </div>
+        </section>
+
+        <section
+          style={{
+            margin: "0 0 20px",
+            padding: "22px 24px",
+            border: "1px solid var(--line)",
+            background: "var(--paper-2)",
+          }}
+        >
+          <p style={{ margin: "0 0 6px", color: "var(--red)", fontFamily: "var(--mono)", fontSize: "12px", letterSpacing: "0.16em" }}>
             SILT V1.1 TECHNICAL ARTICLE &amp; SPATIAL SOVEREIGNTY MANIFESTO (CN / EN) · 2026-12-20
           </p>
           <h2 style={{ margin: "0 0 10px", fontFamily: "var(--serif)", fontSize: "25px" }}>

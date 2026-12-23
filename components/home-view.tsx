@@ -37,6 +37,18 @@ export function HomeView() {
         <p className="promise">{text.promise}</p>
         <div style={{ margin: "18px auto 0", maxWidth: "52rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "12px 18px", fontSize: "14.2px", textAlign: "left", lineHeight: 1.65 }}>
           <div style={{ marginBottom: "6px", paddingBottom: "6px", borderBottom: "1px dashed var(--line)" }}>
+            <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[PLANETARY ROUTER &amp; RFC · 2026.12.22]</strong>
+            <a href="/research" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
+              {lang === "zh"
+                ? "《SILT v2.0 与物理 AI 行星安全路由器白皮书》、全球前沿大模型倡议书 (RFC) 与合规 SDK →"
+                : "SILT v2.0 Physical AI Planetary Safety Router Whitepaper, Global Frontier Labs RFC & SDK →"}
+            </a>
+            <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[CN PDF]</a>
+            <a href="/papers/S2-JEPA/SILT_v2_Physical_AI_Safety_Router_Whitepaper_EN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[EN PDF]</a>
+            <a href="/papers/S2-JEPA/RFC-S2-PSR-2026_Earth_Physical_Safety_Routing_CN_EN.md" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[RFC .MD]</a>
+            <a href="/papers/S2-JEPA/s2_frontier_physical_router_sdk.py" download style={{ fontFamily: "var(--mono)", fontSize: "12.5px" }}>[SDK .PY]</a>
+          </div>
+          <div style={{ marginBottom: "6px", paddingBottom: "6px", borderBottom: "1px dashed var(--line)" }}>
             <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[TECHNICAL ARTICLE · 2026.12.20]</strong>
             <a href="/research" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
               {lang === "zh"
