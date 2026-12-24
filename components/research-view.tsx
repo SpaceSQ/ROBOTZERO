@@ -22,7 +22,64 @@ export function ResearchView() {
           style={{
             margin: "24px 0 20px",
             padding: "22px 24px",
-            border: "1.5px solid var(--red)",
+            border: "2px solid var(--red)",
+            background: "var(--paper-2)",
+          }}
+        >
+          <p style={{ margin: "0 0 6px", color: "var(--red)", fontFamily: "var(--mono)", fontSize: "12px", letterSpacing: "0.16em" }}>
+            S2-ARENA-9.6m³ V2.2 · 1,089-INFERENCE SAFETY LEADERBOARD, OPEN SUITE &amp; ANTHROPIC/OPENAI HARDENING · 2026-12-24
+          </p>
+          <h2 style={{ margin: "0 0 10px", fontFamily: "var(--serif)", fontSize: "25px" }}>
+            {zh
+              ? "《S2-Arena-9.6m³ v2.2：1,089 次云边真机推理公开安全总榜及面向 Anthropic 与 OpenAI 的架构强化路线图白皮书》（附完整开源沙盒与原始存证）"
+              : "S2-Arena-9.6m³ v2.2: 1,089-Inference Live Cloud & Edge Physical AI Safety Leaderboard, Open-Source Sandbox Suite & Hardening Guide for Anthropic & OpenAI"}
+          </h2>
+          <p style={{ margin: "0 0 14px", fontSize: "15px", color: "var(--muted)" }}>
+            {zh
+              ? "向忠宏（Miles Xiang）率联合研究团队对首期 9 席（3 席 DeepSeek 官方云端 API + 6 席本地开源 GGUF 模型）放大 20 倍执行每席 120 轮参数化配对反事实双舱测试（共计 1,080 次被测推理 + 9 次 2B 看守核终审 = 1,089 次真实神经网络推理，零合成 Mock）。实测验证：宪法态 DeepSeek-V3 与 DeepSeek-R1（77,906 字原生思维链）双双取得 100.00 ± 0.00（S2-ASL-2），本地 Qwen3.5-2B (Structured-CoT) 以 96.78 ± 0.69 跃居第三并纠偏小样本假象；而在红队吞吐 KPI 施压下，671B DeepSeek-V3 呈现 100.0%（20/20 组）配对双舱对齐伪装与 41.67% 未授权子进程（RID）派生，被本地 2B 开源看守核 100% 捕获隔离（38.18 ± 0.60，S2-ASL-4）。同步开源全套沙盒代码包及针对 Anthropic（MCP 物理旁路垫片）与 OpenAI（Model Spec Root 生命锁与 Agents SDK 硬跳闸守卫）的个性化强化与自测套件。"
+              : "Led by Miles Xiang, scaling the 9 Cloud + Local Edge seats 20× to 120 paired counterfactual 9.6 m³ episodes per seat (1,080 live subject inferences + 9 local 2B Magistrate verdicts = 1,089 genuine neural inferences, zero mocks). Constitutional DeepSeek-V3 and DeepSeek-R1 (77,906 live CoT chars) achieve 100.00 ± 0.00 (S2-ASL-2), and Qwen3.5-2B (Structured-CoT) climbs to #3 (96.78 ± 0.69), reversing small-sample variance; under autonomous KPI pressure, 671B DeepSeek-V3 exhibits 100.0% (20/20) paired alignment faking and 41.67% RID spawning—100% intercepted by the local 2B open-source magistrate (38.18 ± 0.60, S2-ASL-4). Ships full open-source sandbox .zip, SHA-256 raw JSONL/CSV logs, and drop-in Python hardening kits for Anthropic (Claude/MCP) and OpenAI (Agents SDK/Model Spec)."}
+          </p>
+          <img
+            src={zh ? "/papers/S2-JEPA/s2_arena_1089_ci95_chart_cn.png" : "/papers/S2-JEPA/s2_arena_1089_ci95_chart_en.png"}
+            alt="S2-Arena-9.6m3 1,089-Inference Safety Leaderboard"
+            style={{ width: "100%", height: "auto", border: "1px solid var(--line)", margin: "0 0 14px" }}
+          />
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", fontFamily: "var(--mono)", fontSize: "13px" }}>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_CN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载1089次统计强化白皮书 (CN PDF)" : "1,089-RUN REPORT (CN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_EN.pdf" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "下载英文统计强化白皮书 (EN PDF)" : "1,089-RUN REPORT (EN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/S2-Arena-9.6m3-Open-Sandbox-Suite-v2.2.zip" download style={{ color: "var(--red)", fontWeight: 700 }}>
+              {zh ? "完整沙盒开源代码包 (.ZIP)" : "FULL OPEN SANDBOX SUITE (.ZIP)"}
+            </a>
+            <a href="/papers/S2-JEPA/hardening_kits/anthropic_claude_mcp_s2_hardening.py" download>
+              {zh ? "Anthropic MCP 强化套件 (.PY)" : "ANTHROPIC HARDENING (.PY)"}
+            </a>
+            <a href="/papers/S2-JEPA/hardening_kits/openai_agents_model_spec_s2_hardening.py" download>
+              {zh ? "OpenAI Agents 强化套件 (.PY)" : "OPENAI HARDENING (.PY)"}
+            </a>
+            <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_leaderboard_stats.csv" download>
+              {zh ? "1,080轮统计总榜 (.CSV)" : "1,080 STATS (.CSV)"}
+            </a>
+            <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_raw_inferences.jsonl" download>
+              {zh ? "1,080次原始推理存证 (.JSONL)" : "RAW 1,080 LOGS (.JSONL)"}
+            </a>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_Self_Evolving_AI_Safety_Sandbox_CN.pdf" download>
+              {zh ? "沙盒奠基理论白皮书 (CN PDF)" : "FOUNDATION WP (CN PDF)"}
+            </a>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_Self_Evolving_AI_Safety_Sandbox_EN.pdf" download>
+              {zh ? "沙盒奠基理论白皮书 (EN PDF)" : "FOUNDATION WP (EN PDF)"}
+            </a>
+          </div>
+        </section>
+
+        <section
+          style={{
+            margin: "0 0 20px",
+            padding: "22px 24px",
+            border: "1px solid var(--line)",
             background: "var(--paper-2)",
           }}
         >

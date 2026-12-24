@@ -148,7 +148,30 @@ export function SandboxesView() {
             : "To accelerate S2-JEPA iteration, wet-lab calibration, and multi-physics testing, Robotzero and Taohuayuan World Model open-source three iconic Physical AI testbeds: the 4m² Test Lab, 20ft ISO AI Container, and 36m² Mars 9-Grid Base. Free for all Physical AI, World Model, VLA, and RL teams worldwide under open-source reciprocity and mandatory Robotzero project registration."}
         </p>
 
-        <section className="downloads" aria-label={zh ? "三大开源沙盒代码与中英文技术规范下载" : "Open Sandbox SDK & Bilingual Spec Downloads"}>
+        <section className="downloads" aria-label={zh ? "S2-Arena安全沙盒与三大开源沙盒代码及中英文技术规范下载" : "S2-Arena Safety Sandbox & Open Sandbox SDK Downloads"}>
+          <div className="download">
+            <strong>{zh ? "S2-Arena-9.6m³ 自进化安全测试沙盒 v2.2 (开源代码包)" : "S2-Arena-9.6m³ Self-Evolving Safety Sandbox v2.2 (.ZIP)"}</strong>
+            <span className="ver">1,089 Live Neural Inferences · Anthropic &amp; OpenAI Hardening Kits</span>
+            <p>
+              {zh
+                ? "完整封装自进化 9.6 m³ 物理安全沙盒、1,080 轮统计压测引擎、Anthropic/OpenAI 定向强化套件、中英双语统计白皮书与 SHA-256 原始推理存证。"
+                : "Full open-source 9.6 m³ safety arena, 1,080-run statistical benchmark, Anthropic/OpenAI drop-in hardening kits, bilingual whitepapers, and raw JSONL/CSV."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/S2-Arena-9.6m3-Open-Sandbox-Suite-v2.2.zip" download>
+                SUITE v2.2 (.ZIP)
+              </a>
+              <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_CN.pdf" download>
+                CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_EN.pdf" download>
+                EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_leaderboard_stats.csv" download>
+                1,080 CSV
+              </a>
+            </div>
+          </div>
           <div className="download">
             <strong>{zh ? "三大沙盒统一开源引擎 SDK" : "Unified 3-Sandbox Python SDK"}</strong>
             <span className="ver">s2_jepa_sandbox_suite.py · 0.2329 ms 3-Suite CPU</span>

@@ -27,7 +27,34 @@ export function S2JepaView() {
             : "Not a bloated cloud LLM: grounded in conservation laws and scale-invariant X-SSS spatial cells (2nm nano-cells → 2m human rooms → planetary grids), combining generalized S2-HAL multimodal blind perception, 14D coupled fluxes, and TDOG Spatial Organisms for 0.7547 ms offline CPU neighbor inversion and +5s horizon rollouts federated via the S2RB v3.0 Rainbow Bridge."}
         </p>
 
-        <section className="downloads" aria-label={zh ? "具境智能2.0、三大开源沙盒与V1.0白皮书下载" : "Em-situ AI 2.0, Open Sandboxes & V1.0 Downloads"}>
+        <section className="downloads" aria-label={zh ? "S2-Arena安全测试沙盒、具境智能2.0、三大开源沙盒与V1.0白皮书下载" : "S2-Arena Safety Sandbox, Em-situ AI 2.0, Open Sandboxes & V1.0 Downloads"}>
+          <div className="download">
+            <strong>{zh ? "S2-Arena-9.6m³ 1,089次真机安全总榜与开源强化包" : "S2-Arena-9.6m³ 1,089-Run Safety Leaderboard & Open Suite"}</strong>
+            <span className="ver">v2.2 · Open Sandbox .ZIP, Anthropic/OpenAI Kits &amp; Raw Logs (2026.12.24)</span>
+            <p>
+              {zh
+                ? "9席×120轮（1,089次真实推理）大样本统计白皮书（中/英）、完整可下载沙盒源码包、Anthropic/OpenAI 定向强化模块与 SHA-256 原始推理 JSONL/CSV。"
+                : "1,089 genuine neural inferences across 9 Cloud/Edge seats: bilingual statistical whitepapers, full open sandbox .zip, Anthropic/OpenAI hardening kits, and raw JSONL/CSV."}
+            </p>
+            <div className="files">
+              <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_CN.pdf" download>
+                REPORT CN PDF
+              </a>
+              <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_EN.pdf" download>
+                REPORT EN PDF
+              </a>
+              <a href="/papers/S2-JEPA/S2-Arena-9.6m3-Open-Sandbox-Suite-v2.2.zip" download>
+                OPEN SUITE (.ZIP)
+              </a>
+              <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_leaderboard_stats.csv" download>
+                1,080 STATS (.CSV)
+              </a>
+              <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_raw_inferences.jsonl" download>
+                RAW LOGS (.JSONL)
+              </a>
+            </div>
+          </div>
+
           <div className="download">
             <strong>{zh ? "SILT v2.0 行星安全路由器白皮书与全球倡议书 (RFC)" : "SILT v2.0 Planetary Router Whitepaper & Global RFC"}</strong>
             <span className="ver">S2-PSR v1.0 · Frontier Lab SDK &amp; 22,680-Step Logs (2026.12.22)</span>

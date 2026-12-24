@@ -37,6 +37,19 @@ export function HomeView() {
         <p className="promise">{text.promise}</p>
         <div style={{ margin: "18px auto 0", maxWidth: "52rem", border: "1px solid var(--line)", background: "var(--paper-2)", padding: "12px 18px", fontSize: "14.2px", textAlign: "left", lineHeight: 1.65 }}>
           <div style={{ marginBottom: "6px", paddingBottom: "6px", borderBottom: "1px dashed var(--line)" }}>
+            <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[SAFETY ARENA v2.2 · 2026.12.24]</strong>
+            <a href="/research" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
+              {lang === "zh"
+                ? "S2-Arena-9.6m³ 1,089次真机推理公开安全总榜、完整开源沙盒与 Anthropic/OpenAI 强化倡议白皮书 →"
+                : "S2-Arena-9.6m³ 1,089-Inference Safety Leaderboard, Open Sandbox Suite & Anthropic/OpenAI Hardening Whitepaper →"}
+            </a>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_CN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[CN PDF]</a>
+            <a href="/papers/S2-JEPA/S2_Arena_9m3_1080_Statistical_Report_Hardening_Initiative_EN.pdf" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[EN PDF]</a>
+            <a href="/papers/S2-JEPA/S2-Arena-9.6m3-Open-Sandbox-Suite-v2.2.zip" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[SUITE .ZIP]</a>
+            <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_leaderboard_stats.csv" download style={{ marginRight: "8px", fontFamily: "var(--mono)", fontSize: "12.5px" }}>[1,080 CSV]</a>
+            <a href="/papers/S2-JEPA/live_1080_audit_logs/s2_arena_1080_raw_inferences.jsonl" download style={{ fontFamily: "var(--mono)", fontSize: "12.5px" }}>[RAW JSONL]</a>
+          </div>
+          <div style={{ marginBottom: "6px", paddingBottom: "6px", borderBottom: "1px dashed var(--line)" }}>
             <strong style={{ color: "var(--red)", fontFamily: "var(--mono)", marginRight: "8px" }}>[PLANETARY ROUTER &amp; RFC · 2026.12.22]</strong>
             <a href="/research" style={{ textDecoration: "underline", fontWeight: 700, marginRight: "10px" }}>
               {lang === "zh"
